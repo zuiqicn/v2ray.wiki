@@ -30,7 +30,7 @@ curl https://get.acme.sh | sh
 ~/.acme.sh/acme.sh --issue -d 你的域名 --standalone
 正式安装Trojan
 
-curl -O https://raw.githubusercontent.com/xiaochaib/trojan_atrandys/edit/trojan_mult.sh && chmod +x trojan_mult.sh && ./trojan_mult.sh
+`curl -O https://raw.githubusercontent.com/xiaochaib/trojan_atrandys/edit/trojan_mult.sh && chmod +x trojan_mult.sh && ./trojan_mult.sh`
 [获取Trojan配置信息](https://github.com/xiaochaib/chaiwiki/wiki/%E8%87%AA%E5%BB%BATrojan%E8%8A%82%E7%82%B9%E5%B9%B6%E6%90%AD%E5%BB%BA%E4%BC%AA%E8%A3%85%E7%BD%91%E7%AB%99%EF%BC%8C%E6%8F%90%E5%8D%87%E4%B8%8A%E7%BD%91%E8%8A%82%E7%82%B9%E5%AE%89%E5%85%A8%E6%80%A7%EF%BC%81#%E8%8E%B7%E5%8F%96trojan%E9%85%8D%E7%BD%AE%E4%BF%A1%E6%81%AF)
 复制以下路径到FinalSheel中访问，找到server.conf直接在FinalShell中打开
 
